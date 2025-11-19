@@ -1,0 +1,29 @@
+package com.example.appdevca
+
+import android.os.Bundle
+import android.widget.Button
+import android.widget.EditText
+import android.widget.TextView
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+
+class MainActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        val et1=findViewById<EditText>(R.id.et1)
+        val et2=findViewById<EditText>(R.id.et2)
+        val btn=findViewById<Button>(R.id.btn)
+        val tvresult=findViewById<TextView>(R.id.tvresult)
+
+        btn.setOnClickListener {
+            val a = et1.text.toString()
+            val b = et2.text.toString()
+            tvresult.text = "Username: $a\nPassword: $b"
+        }
+
+    }
+}
